@@ -6,7 +6,7 @@
     <a href="https://www.ipto.ai">IPTO</a> ·
     <a href="https://github.com/orgs/ipto-ai/projects/1">Contributor roadmap</a> ·
     <a href="https://docs.ipto.ai">Developer docs</a> ·
-    <a href="https://admin.ipto.ai">Console</a> ·
+    <a href="https://network.ipto.ai">Network</a> ·
     <a href="https://github.com/orgs/ipto-ai/discussions">Discussions</a>
   </p>
 </div>
