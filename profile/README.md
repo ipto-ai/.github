@@ -1,120 +1,67 @@
 <div align="center">
-  <a href="https://www.ipto.ai"><img width="100%" src="https://raw.githubusercontent.com/ipto-ai/.github/main/profile/ipto.svg" alt="IPTO — A marketplace for AI training and evaluation data"></a>
-  <p><strong>Training data that AI labs can check and people can stand behind.</strong></p>
+  <a href="https://ipto.ai/"><img width="100%" src="https://raw.githubusercontent.com/ipto-ai/.github/main/profile/ipto.svg" alt="IPTO — A marketplace for AI training and evaluation data"></a>
+  <p><strong>License data you own. Find data your AI team needs.</strong></p>
   <p>
-    <a href="https://network.ipto.ai">Marketplace</a> ·
-    <a href="https://github.com/ipto-ai/ipto-sdk">SDK</a> ·
-    <a href="https://github.com/ipto-ai/ipto-network">CLI &amp; MCP</a> ·
-    <a href="https://github.com/ipto-ai/.github/blob/main/RELEASES.md">Downloads</a> ·
-    <a href="https://docs.ipto.ai">Developer docs</a> ·
-    <a href="https://github.com/orgs/ipto-ai/projects/1">Roadmap</a> ·
-    <a href="https://github.com/orgs/ipto-ai/discussions">Discussions</a>
+    <a href="https://ipto.ai/for-data-sellers">Sell data</a> ·
+    <a href="https://ipto.ai/request-data">Request data</a> ·
+    <a href="https://ipto.ai/evaluation-data">Source evaluation data</a> ·
+    <a href="https://ipto.ai/contact">Partner with IPTO</a>
   </p>
 </div>
 
-## Connect your system to IPTO
+IPTO connects data owners and brokers with companies and AI labs buying training and evaluation data. Sellers bring datasets, specialist expertise and the ability to collect new material. Buyers specify what they need, how they intend to use it and how they’ll judge quality.
 
-An expert can turn a difficult decision at work into an example an AI lab can test. IPTO helps suppliers describe what they can share, agree on permitted uses and give labs a way to check what they received.
+**Already on IPTO?** [Open your supplier workspace](https://network.ipto.ai) · [Open your buyer workspace](https://next.ipto.ai)
 
-**New: [IPTO SDK and IPTO Network](https://github.com/orgs/ipto-ai/discussions/13)** are available as developer previews.
+## Sell or license your data
 
-| I want to… | Start here |
+Describe what you own, where it comes from and which uses you can authorize. Include the languages, regions, time periods and volume you cover. If you collect or label data on demand, describe your team’s capacity and turnaround time.
+
+IPTO shares relevant requests with you. You choose which to answer, what to quote and which terms to accept. **You can describe a dataset without uploading the underlying records.**
+
+[List your supply or request an invitation →](https://network.ipto.ai)
+
+## Buy data for a product or business
+
+Start with the task your product needs to perform. Tell us where your current data falls short, what a usable delivery looks like and when you need it. Include any restrictions on geography, privacy, licensing or budget.
+
+Browse [available industries and data types](https://ipto.ai/data), from financial services and healthcare to speech, video, robotics and enterprise knowledge. If you’re still deciding what to buy, [scope the gap with IPTO](https://ipto.ai/scope-data-gap).
+
+[Send a data request →](https://ipto.ai/request-data)
+
+## Source training and evaluation data for an AI lab
+
+Commission specialist judgments, human feedback, agent tasks and private evaluations. Define the decisions you want to measure, the expertise reviewers need and the cases your model struggles with. Specify which material can be used for training and which must stay separate for evaluation.
+
+[Source training data](https://ipto.ai/training-data) · [Plan a private evaluation](https://ipto.ai/evaluation-data) · [Read the buyer’s guide](https://github.com/ipto-ai/the-data-merchants)
+
+## Represent a portfolio as a broker
+
+If you represent publishers, data owners or specialist collection teams, tell us which categories you cover and where you have authority to negotiate. Identify any approvals the rights holder must give before samples, pricing or licensing terms can be shared.
+
+Start with a portfolio summary. Keep client names, confidential files and contracts out of public discussions.
+
+[Discuss a brokerage partnership →](https://ipto.ai/contact)
+
+## From request to delivery
+
+| Stage | What both sides agree on |
 |---|---|
-| Integrate a supplier workflow into an application | [IPTO SDK v0.1.0](https://github.com/ipto-ai/ipto-sdk/releases/tag/v0.1.0) · Native Rust, [13 more languages](https://github.com/ipto-ai/ipto-sdk#language-support) through the CLI, and [OpenAPI](https://github.com/ipto-ai/ipto-sdk/tree/main/api) |
-| Preview a listing from a terminal | [IPTO Network v0.1.0](https://github.com/ipto-ai/ipto-network/releases/tag/v0.1.0) · [Install on Windows, macOS or Linux](https://github.com/ipto-ai/ipto-network#install) |
-| Connect an AI assistant | [Eight read-only MCP tools](https://github.com/ipto-ai/ipto-network/blob/main/docs/mcp.md) · [Three skills](https://github.com/ipto-ai/ipto-network#agent-skills) for matching, listings and replies |
+| Scope | The intended use, coverage, volume, format and delivery date. |
+| Review | What the buyer needs to inspect, how quality will be measured and what the seller can share. |
+| License | Price, permitted uses, retention, restrictions and payment terms. |
+| Delivery | How the buyer will verify the material, accept it or request corrections. |
 
-**Try it offline.** After installing the CLI, save the [fictional invoice listing](https://github.com/ipto-ai/ipto-network/blob/main/examples/listing.json) as `listing.json`, then run:
+[How IPTO works](https://ipto.ai/how-it-works) · [Pricing](https://ipto.ai/pricing) · [Talk to our team](mailto:contact@ipto.ai)
 
-```sh
-ipto-network draft listing.json
-```
+## Tools for your team
 
-![IPTO Network previews a fictional invoice listing locally and returns sent: false](https://raw.githubusercontent.com/ipto-ai/ipto-network/v0.1.0/docs/images/draft.svg)
+- **Prepare and verify data.** [DMT Desktop](https://github.com/ipto-ai/dmt/releases), [DMT Mobile](https://ipto-ai.github.io/dmt-mobile/) and [DMT CLI](https://github.com/ipto-ai/dmt-cli/releases) help teams inspect files, prepare offers and check deliveries.
+- **Evaluate agents.** [RL-studio](https://github.com/ipto-ai/RL-studio) helps labs test decisions. [RLPack](https://github.com/ipto-ai/rlpack) packages the results for verification and replay.
+- **Connect your existing software.** [IPTO SDK](https://github.com/ipto-ai/ipto-sdk) and [IPTO Network](https://github.com/ipto-ai/ipto-network) bring marketplace workflows to applications, terminals and AI assistants. [See the launch and availability details](https://github.com/orgs/ipto-ai/discussions/13).
 
-The preview needs no account. It shows the exact metadata and leaves your files on your device. **Connected requests, responses and hosted MCP are pending deployment.** [Request supplier access](https://network.ipto.ai) or [tell us what you’re building](https://github.com/orgs/ipto-ai/discussions/13).
+## Contributors
 
-## Collect, review and evaluate data
+We welcome contributions to our open-source tools, documentation and research collections. Explore [human feedback](https://github.com/ipto-ai/awesome-human-feedback), [agent evaluation](https://github.com/ipto-ai/awesome-agent-evaluation), [RL environments](https://github.com/ipto-ai/awesome-rl-environments) and [data provenance](https://github.com/ipto-ai/awesome-ai-data-provenance).
 
-| Tool | What you can try | Get it |
-|---|---|---|
-| [DMT Mobile](https://github.com/ipto-ai/dmt-mobile) | Capture a note, inspect files and verify a delivery on your phone. | [Open the app](https://ipto-ai.github.io/dmt-mobile/) |
-| [DMT Desktop](https://github.com/ipto-ai/dmt) | Inspect missing or duplicate records, review sharing permissions and prepare an offer. | [Desktop installers](https://github.com/ipto-ai/dmt/releases) |
-| [DMT CLI](https://github.com/ipto-ai/dmt-cli) | Verify that a delivered file matches an offer from a script or assistant. | [CLI downloads](https://github.com/ipto-ai/dmt-cli/releases) |
-| [RL-studio](https://github.com/ipto-ai/RL-studio) | Practice 240 decisions across five domains and measure performance on unfamiliar cases. | [Studio downloads](https://github.com/ipto-ai/RL-studio/releases) |
-| [RLPack](https://github.com/ipto-ai/rlpack) | Package, sign and replay agent decisions, then verify a transfer. | [Packages and samples](https://github.com/ipto-ai/rlpack/releases) |
-
-A file match establishes that the expected file arrived. Consent, licensing terms and model quality each need their own review.
-
-## Can a lab replay what it received?
-
-**All ten fictional [RL-studio](https://github.com/ipto-ai/RL-studio) traces replayed byte for byte** after packaging with [RLPack](https://github.com/ipto-ai/rlpack). In the finance exercise, 432 decisions went from 97,601 bytes of JSONL to **1,796 bytes** with a signed index and source information. The lab could restore the decisions and reproduce the policy’s score: 9 correct answers on 12 cases held out of training.
-
-| Synthetic delivery | Signed RLPack | Vortex | Lance 2.2 | Parquet Zstd 17 |
-|---|---:|---:|---:|---:|
-| 1,048,576 decisions | **2.340 MB** | 3.705 MB | 4.110 MB | 2.806 MB |
-| 16,384 steps with shared prompts | **2.860 MB** | 6.027 MB | 6.626 MB | 4.137 MB |
-| 98,304 steps with many possible actions and frequent rewards | 2.733 MB | **2.688 MB** | 2.869 MB | 3.569 MB |
-
-When several answers share a prompt, RLPack stores the prompt once per group. That saved **52.5% compared with Vortex** in the shared-prompt test. These Windows measurements include the signed delivery record in each RLPack file.
-
-**[Run six examples](https://github.com/ipto-ai/rlpack/tree/main/examples)** · [Compare all six workloads](https://github.com/ipto-ai/rlpack/tree/main/bench) · [Download a signed sample](https://github.com/ipto-ai/rlpack/releases/tag/v0.1.0-alpha.1) · [Explore the delivery exercise](https://github.com/ipto-ai/.github/blob/main/ROADMAP.md#one-delivery-across-11-projects) · [Track the work](https://github.com/ipto-ai/.github/issues/10)
-
-## What should a lab get when it buys data?
-
-Suppose an AI assistant pays an invoice twice. A finance specialist can show it two bills that look identical but cover separate deliveries. She can also show it two bills with different reference numbers that cover the same delivery. The difference is in the receiving records.
-
-For a lab, the useful question is whether the assistant learns **when to look for that evidence**. A good delivery makes that question possible to test.
-
-| A lab should be able to ask | What a contributor should be able to show |
-|---|---|
-| Where did the example come from? | Who prepared and reviewed it, what was reconstructed, and which details were removed. |
-| What are we allowed to do with it? | The agreed purpose, permitted uses, compensation, retention and a way to report a problem. |
-| What could the agent see at the time? | The information available before the decision, kept separate from the eventual outcome. |
-| What counts as a good decision? | A scoring rule, reasonable alternatives and a case where the usual shortcut fails. |
-| Did it help? | A comparison on unfamiliar cases, including mistakes the previous model handled correctly. |
-
-We want the person who spots a bad answer to have a way to correct it, get credit for the work and reach the teams using that version.
-
-## Follow one invoice from contributor to lab
-
-[**The Data Merchants**](https://github.com/ipto-ai/the-data-merchants#readme), by [Dipankar Sarkar](https://github.com/dipankar) and IPTO contributors, follows a fictional lab deciding what to buy after a duplicate payment. [Try Chapter 9 with the tools](https://github.com/ipto-ai/the-data-merchants#try-chapter-9-with-the-tools) or [download the second edition (PDF)](https://github.com/ipto-ai/the-data-merchants/releases/download/v2.0.0/the-data-merchants.pdf).
-
-Start with [one fictional invoice decision on your phone](https://github.com/ipto-ai/dmt-mobile#field-exercise-from-the-data-merchants). Then [prepare a desktop offer](https://github.com/ipto-ai/dmt#prepare-the-delivery-from-the-data-merchants), [catch a changed amount](https://github.com/ipto-ai/dmt-cli#check-the-delivery-from-the-data-merchants) and [measure decisions on unfamiliar cases](https://github.com/ipto-ai/RL-studio#reproduce-the-book-experiment). You can also run the finance experiment on its own.
-
-## Turn your organization's policies into practice scenarios
-
-Already using **Claude or ChatGPT** with your organization's approved MCP servers? [Add RL-studio alongside them](https://github.com/ipto-ai/RL-studio/blob/main/docs/scenario-mcp.md). For example, ask your assistant to compare purchasing and receiving rules, then draft two fictional invoices that look alike but require different decisions.
-
-1. **Review the draft.** Ask for policy citations separately. Keep real invoices, names and internal identifiers out of the examples.
-2. **Check the cases.** Approve at least two examples per action, then call `scenario_generate`. RL-studio checks for duplicate contexts, missing fields, common identifiers and enough examples to create training and evaluation splits.
-3. **Test the decisions.** Have a specialist verify the answers and permissions. [Import the reviewed JSONL](https://github.com/ipto-ai/RL-studio#use-your-own-data) and measure how often the policy gets unfamiliar cases right.
-
-The scenario server is available in [RL-studio's main branch](https://github.com/ipto-ai/RL-studio#generate-scenarios-with-your-organizations-mcp-servers). Claude can run it locally. Supported ChatGPT web workspaces need an approved Secure MCP Tunnel or authenticated HTTPS gateway. Your assistant handles the source connections; RL-studio receives only the cases submitted to its tool.
-
-## Research and tools for AI labs
-
-| If you need to… | Start here |
-|---|---|
-| Give an agent a realistic place to practice | [Awesome RL Environments](https://github.com/ipto-ai/awesome-rl-environments#readme) — browser, desktop, mobile and robotics tasks |
-| Commission examples and understand how reviewers judge them | [Awesome Human Feedback](https://github.com/ipto-ai/awesome-human-feedback#readme) — expert work, preference data, reward models and supplier reports |
-| Check whether an agent completed the job | [Awesome Agent Evaluation](https://github.com/ipto-ai/awesome-agent-evaluation#readme) — benchmarks, graders and regression tests |
-| Trace a correction to the training runs it affects | [Awesome AI Data Provenance](https://github.com/ipto-ai/awesome-ai-data-provenance#readme) — documentation, lineage, quality and privacy |
-
-[Release directory](https://github.com/ipto-ai/.github/blob/main/RELEASES.md) · [Organization changelog](https://github.com/ipto-ai/.github/blob/main/CHANGELOG.md)
-
-## Try a finance evaluation
-
-![RL-studio practice case showing a software release decision and feedback](https://raw.githubusercontent.com/ipto-ai/RL-studio/main/practice.png)
-
-**A small experiment:** in RL-studio, choose Finance and run 12 epochs. The policy makes 432 decisions on 36 training cases. Check how many of the 12 held-out cases it gets right. Then ask what a thirteenth case would need to test. Repeating a task gives a model more practice; it doesn’t give a lab more independent evidence.
-
-## Read and contribute
-
-Use the [buyer's field sheet](https://github.com/ipto-ai/the-data-merchants/blob/main/chapters/worksheet.tex) to write down what would change your purchasing decision. For the invoice example, would you accept fewer duplicate payments if legitimate suppliers had to wait longer?
-
-If you know a workflow well, [describe a fictional case](https://github.com/orgs/ipto-ai/discussions/3) where two reasonable people might choose differently. Keep real records and personal details private. If you run evaluations, tell us what evidence you would need before accepting a delivery.
-
-[Start with one task](https://github.com/ipto-ai/.github/blob/main/ROADMAP.md) · [Good first issues](https://github.com/search?q=org%3Aipto-ai+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues) · [Integration and outreach plan](https://github.com/ipto-ai/.github/blob/main/outreach/README.md)
-
-The software is MIT licensed. The book is available under CC BY 4.0. Read how we credit [software and data contributors](https://github.com/ipto-ai/RL-studio/blob/main/CREDITS.md) and [book contributors](https://github.com/ipto-ai/the-data-merchants/blob/main/CREDITS.md).
+[Roadmap](https://github.com/ipto-ai/.github/blob/main/ROADMAP.md) · [Good first issues](https://github.com/search?q=org%3Aipto-ai+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues) · [Releases](https://github.com/ipto-ai/.github/blob/main/RELEASES.md) · [Discussions](https://github.com/orgs/ipto-ai/discussions) · [Contributor credits](https://github.com/ipto-ai/RL-studio/blob/main/CREDITS.md)
