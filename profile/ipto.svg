@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="352" viewBox="0 0 1280 352" role="img" aria-labelledby="title">
+  <title id="title">IPTO — A marketplace for AI training and evaluation data</title>
+  <defs>
+    <radialGradient id="night" cx=".76" cy=".45" r=".72">
+      <stop stop-color="#49329a"/><stop offset=".53" stop-color="#1f1949"/><stop offset="1" stop-color="#100e27"/>
+    </radialGradient>
+    <linearGradient id="glass" x2="1" y2=".65">
+      <stop stop-color="#faf8ff"/><stop offset="1" stop-color="#bab1ff"/>
+    </linearGradient>
+    <linearGradient id="purple" x2=".95" y2=".85">
+      <stop stop-color="#bdaaff"/><stop offset=".6" stop-color="#7652fd"/><stop offset="1" stop-color="#4524bf"/>
+    </linearGradient>
+    <pattern id="grid" width="112" height="56" patternUnits="userSpaceOnUse">
+      <path d="M0 28 56 0 112 28 56 56Z" fill="none" stroke="#cebcff" opacity=".17"/>
+      <circle cx="56" r="2" fill="#c6bbff"/>
+    </pattern>
+    <path id="sheet" d="M-135 0 0-68 135 0 0 68Z" stroke-linejoin="round" stroke-width="4"/>
+    <g id="dot"><circle r="14" fill="#81f4d4" opacity=".2"/><circle r="6" fill="#81f4d4" stroke="#19153c" stroke-width="2"/></g>
+    <g id="record" stroke-linejoin="round">
+      <path fill="#81f4d4" d="M-31 12 0-4 31 12 0 28Z"/>
+      <path fill="#9b82ff" stroke="#271a65" stroke-width="4" d="M-31 1 0-15 31 1 0 17Z"/>
+      <path fill="white" stroke="#271a65" stroke-width="4" d="M-31-10 0-26 31-10 0 6Z"/>
+    </g>
+    <clipPath id="border"><rect width="1280" height="352" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#border)">
+    <rect width="1280" height="352" fill="url(#night)"/>
+    <rect x="672" width="608" height="352" fill="url(#grid)" opacity=".65"/>
+    <g fill="none" stroke-width="3">
+      <path d="M644 164 756 108 980 220 1204 108 1316 164M756 276 980 164 1204 276" stroke="#85f5dc"/>
+      <path d="M700 24 980 164 1260 24M644 220 980 388 1316 220" stroke="#b29aff" stroke-dasharray="4 9"/>
+    </g>
+    <use xlink:href="#record" x="756" y="108"/><use xlink:href="#record" x="1204" y="276"/>
+    <use xlink:href="#dot" x="1204" y="108"/><use xlink:href="#dot" x="756" y="276"/>
+    <use xlink:href="#dot" x="812" y="80"/><use xlink:href="#dot" x="1148" y="80"/>
+    <g transform="translate(980 172)">
+      <use xlink:href="#sheet" y="75" fill="#22877d" stroke="#22877d"/>
+      <use xlink:href="#sheet" y="64" fill="#81f4d4" stroke="#b5ffed"/>
+      <use xlink:href="#sheet" y="13" fill="#38229b" stroke="#38229b"/>
+      <use xlink:href="#sheet" fill="url(#purple)" stroke="#c9baff"/>
+      <use xlink:href="#sheet" y="-51" fill="#826bea" stroke="#826bea"/>
+      <use xlink:href="#sheet" y="-64" fill="url(#glass)" stroke="white"/>
+      <path d="m-47-63 34 17 61-31" stroke="#5531cc" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="62" y="160" font-size="134" letter-spacing="-6" font-weight="700" fill="white">IPTO</text>
+    <text x="70" y="229" font-size="39" fill="#d9d2ff">A marketplace for AI training</text>
+    <text x="70" y="278" font-size="39" fill="#81f4d4">and evaluation data</text>
+  </g>
+</svg>

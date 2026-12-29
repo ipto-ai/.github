@@ -6,10 +6,12 @@ These are proposed versions. The linked milestones track scope. Dates depend on 
 
 ## Public projects
 
-As of 27 December 2026. Alpha downloads are previews. Versions for the lists and this repository refer to documentation snapshots. Each project is versioned independently.
+As of 29 December 2026. Alpha downloads are previews. Versions for the lists and this repository refer to documentation snapshots. Each project is versioned independently. Open milestones track remaining work, including items carried over from an integration release.
 
 | Project | Published | Next | Later | Details |
 |---|---|---|---|---|
+| [ipto-sdk](https://github.com/ipto-ai/ipto-sdk) | [v0.1.0](https://github.com/ipto-ai/ipto-sdk/releases/tag/v0.1.0) | — | — | [Changes](https://github.com/ipto-ai/ipto-sdk/blob/main/CHANGELOG.md) · [API guide](https://github.com/ipto-ai/ipto-sdk/tree/main/api) |
+| [ipto-network](https://github.com/ipto-ai/ipto-network) | [v0.1.0](https://github.com/ipto-ai/ipto-network/releases/tag/v0.1.0) | — | — | [Changes](https://github.com/ipto-ai/ipto-network/blob/main/CHANGELOG.md) · [Install](https://github.com/ipto-ai/ipto-network/blob/main/docs/install.md) |
 | [rlpack](https://github.com/ipto-ai/rlpack) | [v0.1.0-alpha.1](https://github.com/ipto-ai/rlpack/releases/tag/v0.1.0-alpha.1) | [v0.1.0-alpha.2](https://github.com/ipto-ai/rlpack/milestone/1) | [v0.1.0-alpha.3](https://github.com/ipto-ai/rlpack/milestone/2) | [Changes](https://github.com/ipto-ai/rlpack/blob/main/CHANGELOG.md) · [Plan](https://github.com/ipto-ai/rlpack/blob/main/RELEASES.md) |
 | [dmt](https://github.com/ipto-ai/dmt) | [v2.0.0-alpha.2](https://github.com/ipto-ai/dmt/releases/tag/v2.0.0-alpha.2) | [v2.0.0-alpha.3](https://github.com/ipto-ai/dmt/milestone/1) | [v2.0.0-alpha.4](https://github.com/ipto-ai/dmt/milestone/2) | [Changes](https://github.com/ipto-ai/dmt/blob/main/CHANGELOG.md) · [Plan](https://github.com/ipto-ai/dmt/blob/main/RELEASES.md) |
 | [dmt-mobile](https://github.com/ipto-ai/dmt-mobile) | [v0.2.0-alpha.1](https://github.com/ipto-ai/dmt-mobile/releases/tag/v0.2.0-alpha.1) | [v0.2.0-alpha.2](https://github.com/ipto-ai/dmt-mobile/milestone/1) | [v0.2.0-alpha.3](https://github.com/ipto-ai/dmt-mobile/milestone/2) | [Changes](https://github.com/ipto-ai/dmt-mobile/blob/main/CHANGELOG.md) · [Plan](https://github.com/ipto-ai/dmt-mobile/blob/main/RELEASES.md) |

@@ -1,21 +1,50 @@
 <div align="center">
-  <h1>IPTO</h1>
+  <a href="https://www.ipto.ai"><img width="100%" src="https://raw.githubusercontent.com/ipto-ai/.github/main/profile/ipto.svg" alt="IPTO — A marketplace for AI training and evaluation data"></a>
   <p><strong>Training data that AI labs can check and people can stand behind.</strong></p>
-  <p>We’re building a network where people can share examples of their work on agreed terms, and labs can test whether those examples help models make better decisions.</p>
   <p>
-    <a href="https://www.ipto.ai">IPTO</a> ·
-    <a href="https://github.com/orgs/ipto-ai/projects/1">Contributor roadmap</a> ·
+    <a href="https://network.ipto.ai">Marketplace</a> ·
+    <a href="https://github.com/ipto-ai/ipto-sdk">SDK</a> ·
+    <a href="https://github.com/ipto-ai/ipto-network">CLI &amp; MCP</a> ·
+    <a href="https://github.com/ipto-ai/.github/blob/main/RELEASES.md">Downloads</a> ·
     <a href="https://docs.ipto.ai">Developer docs</a> ·
-    <a href="https://network.ipto.ai">Network</a> ·
+    <a href="https://github.com/orgs/ipto-ai/projects/1">Roadmap</a> ·
     <a href="https://github.com/orgs/ipto-ai/discussions">Discussions</a>
   </p>
 </div>
 
-## Introducing IPTO SDK and IPTO Network
+## Connect your system to IPTO
 
-Developers can now build supplier integrations for the IPTO data marketplace. Use the [IPTO SDK](https://github.com/ipto-ai/ipto-sdk) for Rust, language bindings and OpenAPI, or install [IPTO Network](https://github.com/ipto-ai/ipto-network) for the CLI, read-only MCP server and three agent skills.
+An expert can turn a difficult decision at work into an example an AI lab can test. IPTO helps suppliers describe what they can share, agree on permitted uses and give labs a way to check what they received.
 
-Try a [fictional listing offline](https://github.com/ipto-ai/ipto-network#try-it-offline). Connected requests, supplier responses and hosted MCP are pending the marketplace API rollout.
+**New: [IPTO SDK and IPTO Network](https://github.com/orgs/ipto-ai/discussions/13)** are available as developer previews.
+
+| I want to… | Start here |
+|---|---|
+| Integrate a supplier workflow into an application | [IPTO SDK v0.1.0](https://github.com/ipto-ai/ipto-sdk/releases/tag/v0.1.0) · Native Rust, [13 more languages](https://github.com/ipto-ai/ipto-sdk#language-support) through the CLI, and [OpenAPI](https://github.com/ipto-ai/ipto-sdk/tree/main/api) |
+| Preview a listing from a terminal | [IPTO Network v0.1.0](https://github.com/ipto-ai/ipto-network/releases/tag/v0.1.0) · [Install on Windows, macOS or Linux](https://github.com/ipto-ai/ipto-network#install) |
+| Connect an AI assistant | [Eight read-only MCP tools](https://github.com/ipto-ai/ipto-network/blob/main/docs/mcp.md) · [Three skills](https://github.com/ipto-ai/ipto-network#agent-skills) for matching, listings and replies |
+
+**Try it offline.** After installing the CLI, save the [fictional invoice listing](https://github.com/ipto-ai/ipto-network/blob/main/examples/listing.json) as `listing.json`, then run:
+
+```sh
+ipto-network draft listing.json
+```
+
+![IPTO Network previews a fictional invoice listing locally and returns sent: false](https://raw.githubusercontent.com/ipto-ai/ipto-network/v0.1.0/docs/images/draft.svg)
+
+The preview needs no account. It shows the exact metadata and leaves your files on your device. **Connected requests, responses and hosted MCP are pending deployment.** [Request supplier access](https://network.ipto.ai) or [tell us what you’re building](https://github.com/orgs/ipto-ai/discussions/13).
+
+## Collect, review and evaluate data
+
+| Tool | What you can try | Get it |
+|---|---|---|
+| [DMT Mobile](https://github.com/ipto-ai/dmt-mobile) | Capture a note, inspect files and verify a delivery on your phone. | [Open the app](https://ipto-ai.github.io/dmt-mobile/) |
+| [DMT Desktop](https://github.com/ipto-ai/dmt) | Inspect missing or duplicate records, review sharing permissions and prepare an offer. | [Desktop installers](https://github.com/ipto-ai/dmt/releases) |
+| [DMT CLI](https://github.com/ipto-ai/dmt-cli) | Verify that a delivered file matches an offer from a script or assistant. | [CLI downloads](https://github.com/ipto-ai/dmt-cli/releases) |
+| [RL-studio](https://github.com/ipto-ai/RL-studio) | Practice 240 decisions across five domains and measure performance on unfamiliar cases. | [Studio downloads](https://github.com/ipto-ai/RL-studio/releases) |
+| [RLPack](https://github.com/ipto-ai/rlpack) | Package, sign and replay agent decisions, then verify a transfer. | [Packages and samples](https://github.com/ipto-ai/rlpack/releases) |
+
+A file match establishes that the expected file arrived. Consent, licensing terms and model quality each need their own review.
 
 ## Can a lab replay what it received?
 
@@ -29,7 +58,7 @@ Try a [fictional listing offline](https://github.com/ipto-ai/ipto-network#try-it
 
 When several answers share a prompt, RLPack stores the prompt once per group. That saved **52.5% compared with Vortex** in the shared-prompt test. These Windows measurements include the signed delivery record in each RLPack file.
 
-**[Run six examples](https://github.com/ipto-ai/rlpack/tree/main/examples)** · [Compare all six workloads](https://github.com/ipto-ai/rlpack/tree/main/bench) · [Download a signed sample](https://github.com/ipto-ai/rlpack/releases/tag/v0.1.0-alpha.1) · [Explore all 11 projects](https://github.com/ipto-ai/.github/blob/main/ROADMAP.md#one-delivery-across-11-projects) · [Track the work](https://github.com/ipto-ai/.github/issues/10)
+**[Run six examples](https://github.com/ipto-ai/rlpack/tree/main/examples)** · [Compare all six workloads](https://github.com/ipto-ai/rlpack/tree/main/bench) · [Download a signed sample](https://github.com/ipto-ai/rlpack/releases/tag/v0.1.0-alpha.1) · [Explore the delivery exercise](https://github.com/ipto-ai/.github/blob/main/ROADMAP.md#one-delivery-across-11-projects) · [Track the work](https://github.com/ipto-ai/.github/issues/10)
 
 ## What should a lab get when it buys data?
 
@@ -74,15 +103,7 @@ The scenario server is available in [RL-studio's main branch](https://github.com
 
 [Release directory](https://github.com/ipto-ai/.github/blob/main/RELEASES.md) · [Organization changelog](https://github.com/ipto-ai/.github/blob/main/CHANGELOG.md)
 
-## What you can try today
-
-Our open-source tools cover parts of that process. **The examples are fictional.** Permissions, payment and delivery terms still need to be agreed separately. A file match establishes that the expected file arrived. It cannot establish consent or model quality.
-
-- **[RL-studio](https://github.com/ipto-ai/RL-studio)** — Try 240 practice and evaluation cases in medical administration, finance, creative production, workplace operations and software engineering. Review a decision, run a simple policy and compare its results on cases kept out of training.
-- **[DMT desktop](https://github.com/ipto-ai/dmt)** — Collect selected files, inspect missing or duplicate records and prepare an offer.
-- **[DMT Mobile](https://ipto-ai.github.io/dmt-mobile/)** — Take notes, inspect files and verify a delivery on your phone, even offline after setup.
-- **[DMT CLI](https://github.com/ipto-ai/dmt-cli)** — Ask your assistant to check that a delivery matches the offer before using it.
-- **[RLPack](https://github.com/ipto-ai/rlpack)** — Compress RL decisions, sign a delivery and verify it after a direct peer transfer. [Run six examples](https://github.com/ipto-ai/rlpack/tree/main/examples) or [compare sizes and read costs](https://github.com/ipto-ai/rlpack/blob/main/bench/README.md).
+## Try a finance evaluation
 
 ![RL-studio practice case showing a software release decision and feedback](https://raw.githubusercontent.com/ipto-ai/RL-studio/main/practice.png)
 
