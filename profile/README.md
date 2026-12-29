@@ -11,6 +11,12 @@
   </p>
 </div>
 
+## Introducing IPTO SDK and IPTO Network
+
+Developers can now build supplier integrations for the IPTO data marketplace. Use the [IPTO SDK](https://github.com/ipto-ai/ipto-sdk) for Rust, language bindings and OpenAPI, or install [IPTO Network](https://github.com/ipto-ai/ipto-network) for the CLI, read-only MCP server and three agent skills.
+
+Try a [fictional listing offline](https://github.com/ipto-ai/ipto-network#try-it-offline). Connected requests, supplier responses and hosted MCP are pending the marketplace API rollout.
+
 ## Can a lab replay what it received?
 
 **All ten fictional [RL-studio](https://github.com/ipto-ai/RL-studio) traces replayed byte for byte** after packaging with [RLPack](https://github.com/ipto-ai/rlpack). In the finance exercise, 432 decisions went from 97,601 bytes of JSONL to **1,796 bytes** with a signed index and source information. The lab could restore the decisions and reproduce the policy’s score: 9 correct answers on 12 cases held out of training.
